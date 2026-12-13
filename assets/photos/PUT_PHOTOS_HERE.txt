@@ -1,0 +1,4 @@
+Drop your photos in this folder (assets/photos/) and run sync-photos.ps1 to load all of them automatically!
+Also drop your two songs into the parent assets/ folder:
+- assets/music-intro.mp3
+- assets/music-earth.mp3

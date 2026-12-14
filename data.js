@@ -365,14 +365,14 @@ window.UNIVERSE_DATA = {
     salutation: "My dearest baby, Misteey,",
     dateLabel: "Written for your Birthday",
     paragraphs: [
-      "Happiest Birthday to the girl who didn't just walk into my life, but quietly became my whole world.",
+      "Happiest Birthday to the girl who didn't just walk into my life, but quietly became my whole world..",
       "I still remember every single piece of how we began, baby — how brave you were to confess first on August 26th, how my heart raced when I confessed back to you on August 27th, and how on August 28th we officially became 'us'.",
       "Every moment with you since then feels like magic I never want to wake up from: your sweet first kiss on my cheek on September 14th, our first real kiss on September 24th, 2026, and even sharing the exact same dream of kissing each other on October 3rd — as if even in sleep, my heart still looks for yours. Then came our first hug on October 9th, and suddenly I knew what home felt like.",
       "And yet, buddhu, if someone asks me what moment means the entire world to me, I will always think of October 30th — coming home together on the same bus while you fell asleep holding my hand. And when that exact same quiet magic happened again on the last day of our 3rd semester, it felt like time paused just for us. Holding your hand while you slept peacefully beside me wasn't just a bus ride — I was holding my entire world.",
-      "Thank you for trusting me, for loving me, and for being my favorite little buddhu and my whole heart. Happiest Birthday once again, baby — may today bring you every bit of joy you bring into my life every single day.",
+      "Thank you for trusting me, for loving me, and for being my favorite little buddhu and my whole heart. Happiest Birthday once again, baby — may today bring you every bit of joy you bring into my life every single day. i love you 3000 buddhu baby . i will never leave you alone in any phase of life .. i love you soo much bacchu.",
     ],
-    signoff: "Forever yours,",
-    ps: "P.S. You can replace or add anything you want to this letter anytime inside data.js.",
+    signoff: "Forever yours,"
+    
   },
 
   // "Open When..." Mood Capsules
